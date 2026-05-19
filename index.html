@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    </head>
+    <body>
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div claas="logo">
+                <div class="logo-icon">📖</div>
+                <span>BOOKSHELF</span>
+            </div>
+
+            <div class="sarch-box">
+                <input type="text" placeholder="Search shelves...">
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-tittle">Library</div>
+                <div class="nav-item" onclick="setactiva(this)">
+                    <div class="nav-item-left">
+                        <span class="nav-icon">📚</span>
+                        <span>All Books</span>
+                    </div>
+                    <span class="nav-count">45</span>
+                </div> 
+            <div class="nav-item active" onclick="setactive(this)">
+                <div class="nav-item-left">
+                    <span class="nav-icon">📖</span>
+                    <span>Currently Reading</span>
+                </div>
+                <span class="nav-count">5</span>
+            </div>
+            <div class="nav-item active" onclick="setactive(this)">
+                <div class="nav-item-left">
+                    <span class="nav-icon">🔖</span>
+                    <span>Want To Read</span>
+                </div>
+                <span class="nav-count">15</span>
+            </div>
+            <div class="nav-item active" onclick="setactive(this)">
+                <div class="nav-item-left">
+                    <span class="nav-icon">✅</span>
+                    <span>Read</span>
+                </div>
+                <span class="nav-count">20</span>
+            </div>
+            <div class="nav-item active" onclick="setactive(this)">
+                <div class="nav-item-left">
+                    <span class="nav-icon">⭐</span>
+                    <span>Favorites</span>
+                </div>
+                <span class="nav-count">5</span>
+            </div>
+            <div class="reading-goal">
+                <div class="goal-tittle">Reading Goal</div>
+                <div class="goal-stats">15 <span>/ 24 Books</span> </div>
+                <div class="goal-year">2026</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 63%"></div>
+                </div>
+                <div class="goal-text">63% complet . 9 books to go</div>
+            </div>
+        </aside>
+        <!-- Main content -->
+        <main class="main-content">
+            <div class="header">
+                <div class="header-actions">
+                    <input type="text" placeholder="Search books...">
+                </div>
+                <div class="user-avtar">MS</div>    
+            </div>
+            <div class="section-header">
+                <div>
+                    <span class="section-icon">Current Reading</span>
+                    <span class="section-count">5 Books</span>
+                </div>
+                <button class="sort-btn">
+                    ↕️ Sort by: Recent
+                </button>
+            </div>
+            <div class="book-grid" id="booksGrid">
+                <!-- Book items will be dynamically added here -->
+            </div>
+    <script src="script.js"></script>
+    </body>
+</html>
